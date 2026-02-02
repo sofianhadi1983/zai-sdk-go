@@ -3,7 +3,7 @@ module github.com/sofianhadi1983/zai-sdk-go
 go 1.25.5
 
 require (
-	github.com/golang-jwt/jwt/v5 v5.3.0
+	github.com/golang-jwt/jwt/v5 v5.3.1
 	github.com/stretchr/testify v1.11.1
 	go.uber.org/mock v0.6.0
 )
